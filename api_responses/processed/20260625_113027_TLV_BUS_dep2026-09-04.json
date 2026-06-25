@@ -1,0 +1,40 @@
+[
+  {
+    "snapshot_date": "2026-06-25 11:30:27",
+    "departure_date": "2026-09-04",
+    "days_till_departure": 71,
+    "destination": "BUS",
+    "airline": "El Al",
+    "flight_number": "LY 5113",
+    "departure_time": "05:15",
+    "aircraft": "B737",
+    "price_usd": 312,
+    "duration_minutes": 135,
+    "is_direct": true,
+    "pi_lowest_price": 312,
+    "pi_price_level": "typical",
+    "pi_typical_low": 185,
+    "pi_typical_high": 345,
+    "pi_price_trend_7d": -8.0,
+    "pi_price_vs_typical_low": 127
+  },
+  {
+    "snapshot_date": "2026-06-25 11:30:27",
+    "departure_date": "2026-09-04",
+    "days_till_departure": 71,
+    "destination": "BUS",
+    "airline": "Israir Airlines",
+    "flight_number": "6H 887",
+    "departure_time": "16:25",
+    "aircraft": "A320",
+    "price_usd": "N/A",
+    "duration_minutes": 135,
+    "is_direct": true,
+    "pi_lowest_price": 312,
+    "pi_price_level": "typical",
+    "pi_typical_low": 185,
+    "pi_typical_high": 345,
+    "pi_price_trend_7d": -8.0,
+    "pi_price_vs_typical_low": 127
+  }
+]

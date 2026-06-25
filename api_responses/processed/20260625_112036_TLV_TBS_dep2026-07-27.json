@@ -1,0 +1,21 @@
+[
+  {
+    "snapshot_date": "2026-06-25 11:20:36",
+    "departure_date": "2026-07-27",
+    "days_till_departure": 32,
+    "destination": "TBS",
+    "airline": "Israir Airlines",
+    "flight_number": "6H 897",
+    "departure_time": "19:40",
+    "aircraft": "B737",
+    "price_usd": "N/A",
+    "duration_minutes": 155,
+    "is_direct": true,
+    "pi_lowest_price": null,
+    "pi_price_level": null,
+    "pi_typical_low": null,
+    "pi_typical_high": null,
+    "pi_price_trend_7d": null,
+    "pi_price_vs_typical_low": null
+  }
+]

@@ -1,0 +1,21 @@
+[
+  {
+    "snapshot_date": "2026-06-25 11:10:36",
+    "departure_date": "2026-09-26",
+    "days_till_departure": 93,
+    "destination": "TLV",
+    "airline": "Georgian Airways",
+    "flight_number": "A9 699",
+    "departure_time": "18:50",
+    "aircraft": "B737",
+    "price_usd": 374,
+    "duration_minutes": 155,
+    "is_direct": true,
+    "pi_lowest_price": 374,
+    "pi_price_level": "typical",
+    "pi_typical_low": 210,
+    "pi_typical_high": 435,
+    "pi_price_trend_7d": -1.57,
+    "pi_price_vs_typical_low": 164
+  }
+]

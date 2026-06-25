@@ -1,0 +1,40 @@
+[
+  {
+    "snapshot_date": "2026-06-25 11:04:30",
+    "departure_date": "2026-07-20",
+    "days_till_departure": 25,
+    "destination": "TLV",
+    "airline": "Israir Airlines",
+    "flight_number": "6H 896",
+    "departure_time": "02:05",
+    "aircraft": "A320",
+    "price_usd": "N/A",
+    "duration_minutes": 160,
+    "is_direct": true,
+    "pi_lowest_price": null,
+    "pi_price_level": null,
+    "pi_typical_low": null,
+    "pi_typical_high": null,
+    "pi_price_trend_7d": null,
+    "pi_price_vs_typical_low": null
+  },
+  {
+    "snapshot_date": "2026-06-25 11:04:30",
+    "departure_date": "2026-07-20",
+    "days_till_departure": 25,
+    "destination": "TLV",
+    "airline": "Israir Airlines",
+    "flight_number": "6H 892",
+    "departure_time": "03:35",
+    "aircraft": "B737",
+    "price_usd": "N/A",
+    "duration_minutes": 160,
+    "is_direct": true,
+    "pi_lowest_price": null,
+    "pi_price_level": null,
+    "pi_typical_low": null,
+    "pi_typical_high": null,
+    "pi_price_trend_7d": null,
+    "pi_price_vs_typical_low": null
+  }
+]

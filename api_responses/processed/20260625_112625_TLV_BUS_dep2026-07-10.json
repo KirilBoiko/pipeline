@@ -1,0 +1,40 @@
+[
+  {
+    "snapshot_date": "2026-06-25 11:26:25",
+    "departure_date": "2026-07-10",
+    "days_till_departure": 15,
+    "destination": "BUS",
+    "airline": "Israir Airlines",
+    "flight_number": "6H 883",
+    "departure_time": "08:30",
+    "aircraft": "A320",
+    "price_usd": "N/A",
+    "duration_minutes": 135,
+    "is_direct": true,
+    "pi_lowest_price": null,
+    "pi_price_level": null,
+    "pi_typical_low": null,
+    "pi_typical_high": null,
+    "pi_price_trend_7d": null,
+    "pi_price_vs_typical_low": null
+  },
+  {
+    "snapshot_date": "2026-06-25 11:26:25",
+    "departure_date": "2026-07-10",
+    "days_till_departure": 15,
+    "destination": "BUS",
+    "airline": "Israir Airlines",
+    "flight_number": "6H 887",
+    "departure_time": "16:25",
+    "aircraft": "A320",
+    "price_usd": "N/A",
+    "duration_minutes": 135,
+    "is_direct": true,
+    "pi_lowest_price": null,
+    "pi_price_level": null,
+    "pi_typical_low": null,
+    "pi_typical_high": null,
+    "pi_price_trend_7d": null,
+    "pi_price_vs_typical_low": null
+  }
+]

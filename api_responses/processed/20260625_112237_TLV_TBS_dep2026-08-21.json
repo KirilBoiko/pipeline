@@ -1,0 +1,40 @@
+[
+  {
+    "snapshot_date": "2026-06-25 11:22:37",
+    "departure_date": "2026-08-21",
+    "days_till_departure": 57,
+    "destination": "TBS",
+    "airline": "El Al",
+    "flight_number": "LY 5117",
+    "departure_time": "13:30",
+    "aircraft": "B737",
+    "price_usd": 342,
+    "duration_minutes": 155,
+    "is_direct": true,
+    "pi_lowest_price": 342,
+    "pi_price_level": "typical",
+    "pi_typical_low": 175,
+    "pi_typical_high": 385,
+    "pi_price_trend_7d": -12.86,
+    "pi_price_vs_typical_low": 167
+  },
+  {
+    "snapshot_date": "2026-06-25 11:22:37",
+    "departure_date": "2026-08-21",
+    "days_till_departure": 57,
+    "destination": "TBS",
+    "airline": "Georgian Airways",
+    "flight_number": "A9 696",
+    "departure_time": "10:40",
+    "aircraft": "B737",
+    "price_usd": 542,
+    "duration_minutes": 150,
+    "is_direct": true,
+    "pi_lowest_price": 342,
+    "pi_price_level": "typical",
+    "pi_typical_low": 175,
+    "pi_typical_high": 385,
+    "pi_price_trend_7d": -12.86,
+    "pi_price_vs_typical_low": 167
+  }
+]

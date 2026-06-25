@@ -1,0 +1,21 @@
+[
+  {
+    "snapshot_date": "2026-06-25 11:13:11",
+    "departure_date": "2026-07-31",
+    "days_till_departure": 36,
+    "destination": "TLV",
+    "airline": "El Al",
+    "flight_number": "LY 5406",
+    "departure_time": "00:45",
+    "aircraft": "B737",
+    "price_usd": 390,
+    "duration_minutes": 135,
+    "is_direct": true,
+    "pi_lowest_price": 390,
+    "pi_price_level": "typical",
+    "pi_typical_low": 260,
+    "pi_typical_high": 400,
+    "pi_price_trend_7d": -4.14,
+    "pi_price_vs_typical_low": 130
+  }
+]

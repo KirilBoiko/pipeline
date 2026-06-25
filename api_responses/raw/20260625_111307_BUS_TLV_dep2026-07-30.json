@@ -1,0 +1,275 @@
+{
+  "search_metadata": {
+    "id": "search_6dAL2p4KqYsDdNpdRk7wnGOm",
+    "status": "Success",
+    "created_at": "2026-06-25T07:13:06Z",
+    "request_time_taken": 1.11,
+    "parsing_time_taken": 0.02,
+    "total_time_taken": 1.13,
+    "request_url": "https://www.google.com/travel/flights/search?tfs=CBwQAhogEgoyMDI2LTA3LTMwKABqBwgBEgNCVVNyBwgBEgNUTFZAAUgBcAGCAQsI____________AZgBAg&hl=en&gl=us&curr=USD",
+    "html_url": "https://www.searchapi.io/api/v1/searches/search_6dAL2p4KqYsDdNpdRk7wnGOm.html",
+    "json_url": "https://www.searchapi.io/api/v1/searches/search_6dAL2p4KqYsDdNpdRk7wnGOm"
+  },
+  "search_parameters": {
+    "engine": "google_flights",
+    "departure_id": "BUS",
+    "arrival_id": "TLV",
+    "currency": "USD",
+    "hl": "en",
+    "gl": "us",
+    "outbound_date": "2026-07-30",
+    "flight_type": "one_way",
+    "travel_class": "economy",
+    "stops": "nonstop",
+    "adults": "1",
+    "children": "0",
+    "infants_in_seat": "0",
+    "infants_on_lap": "0"
+  },
+  "other_flights": [
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Alexander Kartveli Batumi International Airport (BUS)",
+            "id": "BUS",
+            "date": "2026-07-30",
+            "time": "09:50"
+          },
+          "arrival_airport": {
+            "name": "Ben Gurion Airport",
+            "id": "TLV",
+            "date": "2026-07-30",
+            "time": "11:20"
+          },
+          "duration": 150,
+          "airplane": "Airbus A320",
+          "airline": "Israir Airlines",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/6H.png",
+          "travel_class": "Economy",
+          "flight_number": "6H 884",
+          "extensions": [
+            "Seat type Below Average Legroom",
+            "Legroom 28 inches",
+            "Carbon emission: 122 kg"
+          ],
+          "detected_extensions": {
+            "seat_type": "Below Average Legroom",
+            "legroom_short": "28 in",
+            "legroom_long": "28 inches",
+            "carbon_emission": 122
+          }
+        }
+      ],
+      "total_duration": 150,
+      "carbon_emissions": {
+        "this_flight": 123000,
+        "typical_for_this_route": 123000,
+        "difference_percent": 0,
+        "lowest_route": 123000
+      },
+      "type": "One way",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/6H.png",
+      "booking_token": "WyJDalJJWVVvMGMxZDFOWGRVUjBsQlEyZHlWVkZDUnkwdExTMHRMWFowWW1kdE5TMXVNa0ZCUVVGQlIyODRNVkZKU213d1lrbEJFZ1UyU0RnNE5EZ2QiLFtbIkJVUyIsIjIwMjYtMDctMzAiLCJUTFYiLG51bGwsIjZIIiwiODg0Il1dXQ=="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Alexander Kartveli Batumi International Airport (BUS)",
+            "id": "BUS",
+            "date": "2026-07-30",
+            "time": "12:15"
+          },
+          "arrival_airport": {
+            "name": "Ben Gurion Airport",
+            "id": "TLV",
+            "date": "2026-07-30",
+            "time": "13:45"
+          },
+          "duration": 150,
+          "airplane": "Airbus A320",
+          "airline": "Israir Airlines",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/6H.png",
+          "travel_class": "Economy",
+          "flight_number": "6H 890",
+          "extensions": [
+            "Seat type Below Average Legroom",
+            "Legroom 28 inches",
+            "Carbon emission: 122 kg"
+          ],
+          "detected_extensions": {
+            "seat_type": "Below Average Legroom",
+            "legroom_short": "28 in",
+            "legroom_long": "28 inches",
+            "carbon_emission": 122
+          }
+        }
+      ],
+      "total_duration": 150,
+      "carbon_emissions": {
+        "this_flight": 123000,
+        "typical_for_this_route": 123000,
+        "difference_percent": 0,
+        "lowest_route": 123000
+      },
+      "type": "One way",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/6H.png",
+      "booking_token": "WyJDalJJWVVvMGMxZDFOWGRVUjBsQlEyZHlWVkZDUnkwdExTMHRMWFowWW1kdE5TMXVNa0ZCUVVGQlIyODRNVkZKU213d1lrbEJFZ1UyU0RnNU1EZ2QiLFtbIkJVUyIsIjIwMjYtMDctMzAiLCJUTFYiLG51bGwsIjZIIiwiODkwIl1dXQ=="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Alexander Kartveli Batumi International Airport (BUS)",
+            "id": "BUS",
+            "date": "2026-07-30",
+            "time": "12:30"
+          },
+          "arrival_airport": {
+            "name": "Ben Gurion Airport",
+            "id": "TLV",
+            "date": "2026-07-30",
+            "time": "14:00"
+          },
+          "duration": 150,
+          "airplane": "Airbus A320",
+          "airline": "Euroairlines",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/Q4.png",
+          "travel_class": "Economy",
+          "flight_number": "Q4 2111",
+          "extensions": [
+            "Carbon emission: 122 kg"
+          ],
+          "detected_extensions": {
+            "carbon_emission": 122
+          }
+        }
+      ],
+      "total_duration": 150,
+      "carbon_emissions": {
+        "this_flight": 123000,
+        "typical_for_this_route": 123000,
+        "difference_percent": 0,
+        "lowest_route": 123000
+      },
+      "type": "One way",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/Q4.png",
+      "booking_token": "WyJDalJJWVVvMGMxZDFOWGRVUjBsQlEyZHlWVkZDUnkwdExTMHRMWFowWW1kdE5TMXVNa0ZCUVVGQlIyODRNVkZKU213d1lrbEJFZ1pSTkRJeE1URTRIUT09IixbWyJCVVMiLCIyMDI2LTA3LTMwIiwiVExWIixudWxsLCJRNCIsIjIxMTEiXV1d"
+    }
+  ],
+  "airports": [
+    {
+      "departure": [
+        {
+          "airport": {
+            "id": "BUS",
+            "name": "Alexander Kartveli Batumi International Airport (BUS)"
+          },
+          "city": "Batumi",
+          "country": "Georgia",
+          "country_code": "GE",
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQXKN8H1DZ64biDTJAjF_gTp1C0wSEWUsntR_SfOM8OvmTsM2GQeZb6bXZgwJl77YZ35pFzMqnJUpFweg",
+          "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT4wvasR6842WsJ5bKXXIUYdbp7NQbMC794N1uLV7jBvB6F1aasiv2Bka3F7rYn-QpctRvwCe7qrgZKVlJXCNqW2QiGIyK_XpNMEhzTie0"
+        }
+      ],
+      "arrival": [
+        {
+          "airport": {
+            "id": "TLV",
+            "name": "Ben Gurion Airport"
+          },
+          "city": "Tel Aviv-Yafo",
+          "country": "Israel",
+          "country_code": "IL",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4e63C86oyO0NLnyQWI9x_9hvFEvnelzdcWsD7SdOWtcg5s1LjiJ9stCgJqegVqoRkrxMuuEjmfl_heQ",
+          "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvWYb9eDBCdLxo8wHrosbHDGcMUhNaccLBR0I4wj8Fi4IJMB-cxVxStMZHMxcTUAL-yY2qP-6E6z704psILiO5Mw0_He3gtOR2kaW_Uys"
+        }
+      ]
+    }
+  ],
+  "airlines": {
+    "alliances": [
+      {
+        "code": "ONEWORLD",
+        "name": "Oneworld"
+      },
+      {
+        "code": "SKYTEAM",
+        "name": "SkyTeam"
+      },
+      {
+        "code": "STAR_ALLIANCE",
+        "name": "Star Alliance"
+      }
+    ],
+    "airlines": [
+      {
+        "code": "BT",
+        "name": "Air Baltic"
+      },
+      {
+        "code": "IZ",
+        "name": "Arkia"
+      },
+      {
+        "code": "J2",
+        "name": "Azerbaijan Airlines"
+      },
+      {
+        "code": "LY",
+        "name": "El Al"
+      },
+      {
+        "code": "EK",
+        "name": "Emirates"
+      },
+      {
+        "code": "Q4",
+        "name": "Euroairlines"
+      },
+      {
+        "code": "FZ",
+        "name": "flydubai"
+      },
+      {
+        "code": "5F",
+        "name": "FLYONE"
+      },
+      {
+        "code": "3F",
+        "name": "FLYONE Armenia"
+      },
+      {
+        "code": "A9",
+        "name": "Georgian Airways"
+      },
+      {
+        "code": "6H",
+        "name": "Israir Airlines"
+      },
+      {
+        "code": "WZ",
+        "name": "Red Wings"
+      },
+      {
+        "code": "HY",
+        "name": "Uzbekistan"
+      }
+    ],
+    "hubs": [
+      {
+        "code": "GYD",
+        "name": "Baku"
+      },
+      {
+        "code": "IST",
+        "name": "Istanbul"
+      },
+      {
+        "code": "RIX",
+        "name": "Riga"
+      }
+    ]
+  }
+}

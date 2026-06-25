@@ -1,0 +1,40 @@
+[
+  {
+    "snapshot_date": "2026-06-25 11:23:08",
+    "departure_date": "2026-08-29",
+    "days_till_departure": 65,
+    "destination": "TBS",
+    "airline": "Georgian Airways",
+    "flight_number": "A9 700",
+    "departure_time": "21:25",
+    "aircraft": "B737",
+    "price_usd": 389,
+    "duration_minutes": 150,
+    "is_direct": true,
+    "pi_lowest_price": 389,
+    "pi_price_level": "typical",
+    "pi_typical_low": 175,
+    "pi_typical_high": 390,
+    "pi_price_trend_7d": null,
+    "pi_price_vs_typical_low": 214
+  },
+  {
+    "snapshot_date": "2026-06-25 11:23:08",
+    "departure_date": "2026-08-29",
+    "days_till_departure": 65,
+    "destination": "TBS",
+    "airline": "Israir Airlines",
+    "flight_number": "6H 893",
+    "departure_time": "23:00",
+    "aircraft": "B737",
+    "price_usd": "N/A",
+    "duration_minutes": 155,
+    "is_direct": true,
+    "pi_lowest_price": 389,
+    "pi_price_level": "typical",
+    "pi_typical_low": 175,
+    "pi_typical_high": 390,
+    "pi_price_trend_7d": null,
+    "pi_price_vs_typical_low": 214
+  }
+]

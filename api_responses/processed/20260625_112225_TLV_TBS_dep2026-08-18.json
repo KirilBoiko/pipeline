@@ -1,0 +1,40 @@
+[
+  {
+    "snapshot_date": "2026-06-25 11:22:25",
+    "departure_date": "2026-08-18",
+    "days_till_departure": 54,
+    "destination": "TBS",
+    "airline": "El Al",
+    "flight_number": "LY 5109",
+    "departure_time": "20:50",
+    "aircraft": "B737",
+    "price_usd": 342,
+    "duration_minutes": 155,
+    "is_direct": true,
+    "pi_lowest_price": 342,
+    "pi_price_level": "typical",
+    "pi_typical_low": 175,
+    "pi_typical_high": 390,
+    "pi_price_trend_7d": 42.0,
+    "pi_price_vs_typical_low": 167
+  },
+  {
+    "snapshot_date": "2026-06-25 11:22:25",
+    "departure_date": "2026-08-18",
+    "days_till_departure": 54,
+    "destination": "TBS",
+    "airline": "Israir Airlines",
+    "flight_number": "6H 893",
+    "departure_time": "19:40",
+    "aircraft": "B737",
+    "price_usd": "N/A",
+    "duration_minutes": 155,
+    "is_direct": true,
+    "pi_lowest_price": 342,
+    "pi_price_level": "typical",
+    "pi_typical_low": 175,
+    "pi_typical_high": 390,
+    "pi_price_trend_7d": 42.0,
+    "pi_price_vs_typical_low": 167
+  }
+]

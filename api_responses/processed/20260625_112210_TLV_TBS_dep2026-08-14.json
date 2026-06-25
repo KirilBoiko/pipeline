@@ -1,0 +1,40 @@
+[
+  {
+    "snapshot_date": "2026-06-25 11:22:10",
+    "departure_date": "2026-08-14",
+    "days_till_departure": 50,
+    "destination": "TBS",
+    "airline": "Arkia",
+    "flight_number": "IZ 417",
+    "departure_time": "18:10",
+    "aircraft": "A320",
+    "price_usd": 318,
+    "duration_minutes": 155,
+    "is_direct": true,
+    "pi_lowest_price": null,
+    "pi_price_level": null,
+    "pi_typical_low": null,
+    "pi_typical_high": null,
+    "pi_price_trend_7d": null,
+    "pi_price_vs_typical_low": null
+  },
+  {
+    "snapshot_date": "2026-06-25 11:22:10",
+    "departure_date": "2026-08-14",
+    "days_till_departure": 50,
+    "destination": "TBS",
+    "airline": "Georgian Airways",
+    "flight_number": "A9 696",
+    "departure_time": "10:40",
+    "aircraft": "B737",
+    "price_usd": 953,
+    "duration_minutes": 150,
+    "is_direct": true,
+    "pi_lowest_price": null,
+    "pi_price_level": null,
+    "pi_typical_low": null,
+    "pi_typical_high": null,
+    "pi_price_trend_7d": null,
+    "pi_price_vs_typical_low": null
+  }
+]

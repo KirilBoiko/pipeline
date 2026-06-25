@@ -1,0 +1,21 @@
+[
+  {
+    "snapshot_date": "2026-06-25 11:15:06",
+    "departure_date": "2026-08-28",
+    "days_till_departure": 64,
+    "destination": "TLV",
+    "airline": "Arkia",
+    "flight_number": "IZ 414",
+    "departure_time": "11:15",
+    "aircraft": "A321n",
+    "price_usd": 478,
+    "duration_minutes": 150,
+    "is_direct": true,
+    "pi_lowest_price": null,
+    "pi_price_level": null,
+    "pi_typical_low": null,
+    "pi_typical_high": null,
+    "pi_price_trend_7d": null,
+    "pi_price_vs_typical_low": null
+  }
+]

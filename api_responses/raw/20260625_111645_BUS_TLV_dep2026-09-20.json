@@ -1,0 +1,504 @@
+{
+  "search_metadata": {
+    "id": "search_rpB8WlvR38SqzK20PkXOyEn1",
+    "status": "Success",
+    "created_at": "2026-06-25T07:16:45Z",
+    "request_time_taken": 1.18,
+    "parsing_time_taken": 0.01,
+    "total_time_taken": 1.19,
+    "request_url": "https://www.google.com/travel/flights/search?tfs=CBwQAhogEgoyMDI2LTA5LTIwKABqBwgBEgNCVVNyBwgBEgNUTFZAAUgBcAGCAQsI____________AZgBAg&hl=en&gl=us&curr=USD",
+    "html_url": "https://www.searchapi.io/api/v1/searches/search_rpB8WlvR38SqzK20PkXOyEn1.html",
+    "json_url": "https://www.searchapi.io/api/v1/searches/search_rpB8WlvR38SqzK20PkXOyEn1"
+  },
+  "search_parameters": {
+    "engine": "google_flights",
+    "departure_id": "BUS",
+    "arrival_id": "TLV",
+    "currency": "USD",
+    "hl": "en",
+    "gl": "us",
+    "outbound_date": "2026-09-20",
+    "flight_type": "one_way",
+    "travel_class": "economy",
+    "stops": "nonstop",
+    "adults": "1",
+    "children": "0",
+    "infants_in_seat": "0",
+    "infants_on_lap": "0"
+  },
+  "other_flights": [
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Alexander Kartveli Batumi International Airport (BUS)",
+            "id": "BUS",
+            "date": "2026-09-20",
+            "time": "09:35"
+          },
+          "arrival_airport": {
+            "name": "Ben Gurion Airport",
+            "id": "TLV",
+            "date": "2026-09-20",
+            "time": "10:50"
+          },
+          "duration": 135,
+          "airplane": "Boeing 737",
+          "airline": "El Al",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LY.png",
+          "travel_class": "Economy",
+          "flight_number": "LY 5114",
+          "extensions": [
+            "Seat type Below Average Legroom",
+            "Legroom 29 inches",
+            "Carbon emission: 131 kg"
+          ],
+          "detected_extensions": {
+            "seat_type": "Below Average Legroom",
+            "legroom_short": "29 in",
+            "legroom_long": "29 inches",
+            "carbon_emission": 131
+          }
+        }
+      ],
+      "total_duration": 135,
+      "carbon_emissions": {
+        "this_flight": 131000,
+        "typical_for_this_route": 123000,
+        "difference_percent": 7,
+        "lowest_route": 127000
+      },
+      "price": 337,
+      "type": "One way",
+      "extensions": [
+        "Bag and fare conditions depend on the return flight"
+      ],
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LY.png",
+      "booking_token": "WyJDalJJWnpscmMzZExYMkp6Y0UxQlExOTJZWGRDUnkwdExTMHRMVzlyYW5JeE1DMXVNVUZCUVVGQlIyODRNV1F3U2pWQk9FbEJFZ1pNV1RVeE1UUWFDd2psaGdJUUFob0RWVk5FT0IxdzVZWUMiLFtbIkJVUyIsIjIwMjYtMDktMjAiLCJUTFYiLG51bGwsIkxZIiwiNTExNCJdXV0="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Alexander Kartveli Batumi International Airport (BUS)",
+            "id": "BUS",
+            "date": "2026-09-20",
+            "time": "12:30"
+          },
+          "arrival_airport": {
+            "name": "Ben Gurion Airport",
+            "id": "TLV",
+            "date": "2026-09-20",
+            "time": "14:00"
+          },
+          "duration": 150,
+          "airplane": "Airbus A320",
+          "airline": "Euroairlines",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/Q4.png",
+          "travel_class": "Economy",
+          "flight_number": "Q4 2111",
+          "extensions": [
+            "Carbon emission: 122 kg"
+          ],
+          "detected_extensions": {
+            "carbon_emission": 122
+          }
+        }
+      ],
+      "total_duration": 150,
+      "carbon_emissions": {
+        "this_flight": 123000,
+        "typical_for_this_route": 123000,
+        "difference_percent": 0,
+        "lowest_route": 127000
+      },
+      "type": "One way",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/Q4.png",
+      "booking_token": "WyJDalJJWnpscmMzZExYMkp6Y0UxQlExOTJZWGRDUnkwdExTMHRMVzlyYW5JeE1DMXVNVUZCUVVGQlIyODRNV1F3U2pWQk9FbEJFZ1pSTkRJeE1URTRIUT09IixbWyJCVVMiLCIyMDI2LTA5LTIwIiwiVExWIixudWxsLCJRNCIsIjIxMTEiXV1d"
+    }
+  ],
+  "price_insights": {
+    "lowest_price": 337,
+    "price_level": "high",
+    "typical_price_range": {
+      "low_price": 225,
+      "high_price": 415
+    },
+    "price_history": [
+      {
+        "price": 266,
+        "iso_date": "2026-04-24T20:00:00Z"
+      },
+      {
+        "price": 266,
+        "iso_date": "2026-04-25T20:00:00Z"
+      },
+      {
+        "price": 266,
+        "iso_date": "2026-04-26T20:00:00Z"
+      },
+      {
+        "price": 266,
+        "iso_date": "2026-04-27T20:00:00Z"
+      },
+      {
+        "price": 267,
+        "iso_date": "2026-04-28T20:00:00Z"
+      },
+      {
+        "price": 266,
+        "iso_date": "2026-04-29T20:00:00Z"
+      },
+      {
+        "price": 265,
+        "iso_date": "2026-04-30T20:00:00Z"
+      },
+      {
+        "price": 266,
+        "iso_date": "2026-05-01T20:00:00Z"
+      },
+      {
+        "price": 267,
+        "iso_date": "2026-05-02T20:00:00Z"
+      },
+      {
+        "price": 267,
+        "iso_date": "2026-05-03T20:00:00Z"
+      },
+      {
+        "price": 267,
+        "iso_date": "2026-05-04T20:00:00Z"
+      },
+      {
+        "price": 266,
+        "iso_date": "2026-05-05T20:00:00Z"
+      },
+      {
+        "price": 266,
+        "iso_date": "2026-05-06T20:00:00Z"
+      },
+      {
+        "price": 268,
+        "iso_date": "2026-05-07T20:00:00Z"
+      },
+      {
+        "price": 268,
+        "iso_date": "2026-05-08T20:00:00Z"
+      },
+      {
+        "price": 268,
+        "iso_date": "2026-05-09T20:00:00Z"
+      },
+      {
+        "price": 268,
+        "iso_date": "2026-05-10T20:00:00Z"
+      },
+      {
+        "price": 343,
+        "iso_date": "2026-05-11T20:00:00Z"
+      },
+      {
+        "price": 343,
+        "iso_date": "2026-05-12T20:00:00Z"
+      },
+      {
+        "price": 344,
+        "iso_date": "2026-05-13T20:00:00Z"
+      },
+      {
+        "price": 342,
+        "iso_date": "2026-05-14T20:00:00Z"
+      },
+      {
+        "price": 339,
+        "iso_date": "2026-05-15T20:00:00Z"
+      },
+      {
+        "price": 339,
+        "iso_date": "2026-05-16T20:00:00Z"
+      },
+      {
+        "price": 339,
+        "iso_date": "2026-05-17T20:00:00Z"
+      },
+      {
+        "price": 339,
+        "iso_date": "2026-05-18T20:00:00Z"
+      },
+      {
+        "price": 340,
+        "iso_date": "2026-05-19T20:00:00Z"
+      },
+      {
+        "price": 339,
+        "iso_date": "2026-05-20T20:00:00Z"
+      },
+      {
+        "price": 338,
+        "iso_date": "2026-05-21T20:00:00Z"
+      },
+      {
+        "price": 340,
+        "iso_date": "2026-05-22T20:00:00Z"
+      },
+      {
+        "price": 340,
+        "iso_date": "2026-05-23T20:00:00Z"
+      },
+      {
+        "price": 340,
+        "iso_date": "2026-05-24T20:00:00Z"
+      },
+      {
+        "price": 340,
+        "iso_date": "2026-05-25T20:00:00Z"
+      },
+      {
+        "price": 341,
+        "iso_date": "2026-05-26T20:00:00Z"
+      },
+      {
+        "price": 341,
+        "iso_date": "2026-05-27T20:00:00Z"
+      },
+      {
+        "price": 340,
+        "iso_date": "2026-05-28T20:00:00Z"
+      },
+      {
+        "price": 340,
+        "iso_date": "2026-05-29T20:00:00Z"
+      },
+      {
+        "price": 340,
+        "iso_date": "2026-05-30T20:00:00Z"
+      },
+      {
+        "price": 340,
+        "iso_date": "2026-05-31T20:00:00Z"
+      },
+      {
+        "price": 340,
+        "iso_date": "2026-06-01T20:00:00Z"
+      },
+      {
+        "price": 339,
+        "iso_date": "2026-06-02T20:00:00Z"
+      },
+      {
+        "price": 344,
+        "iso_date": "2026-06-03T20:00:00Z"
+      },
+      {
+        "price": 343,
+        "iso_date": "2026-06-04T20:00:00Z"
+      },
+      {
+        "price": 343,
+        "iso_date": "2026-06-05T20:00:00Z"
+      },
+      {
+        "price": 340,
+        "iso_date": "2026-06-06T20:00:00Z"
+      },
+      {
+        "price": 340,
+        "iso_date": "2026-06-07T20:00:00Z"
+      },
+      {
+        "price": 340,
+        "iso_date": "2026-06-08T20:00:00Z"
+      },
+      {
+        "price": 342,
+        "iso_date": "2026-06-09T20:00:00Z"
+      },
+      {
+        "price": 342,
+        "iso_date": "2026-06-10T20:00:00Z"
+      },
+      {
+        "price": 342,
+        "iso_date": "2026-06-11T20:00:00Z"
+      },
+      {
+        "price": 338,
+        "iso_date": "2026-06-12T20:00:00Z"
+      },
+      {
+        "price": 342,
+        "iso_date": "2026-06-13T20:00:00Z"
+      },
+      {
+        "price": 342,
+        "iso_date": "2026-06-14T20:00:00Z"
+      },
+      {
+        "price": 342,
+        "iso_date": "2026-06-15T20:00:00Z"
+      },
+      {
+        "price": 343,
+        "iso_date": "2026-06-16T20:00:00Z"
+      },
+      {
+        "price": 343,
+        "iso_date": "2026-06-17T20:00:00Z"
+      },
+      {
+        "price": 341,
+        "iso_date": "2026-06-18T20:00:00Z"
+      },
+      {
+        "price": 338,
+        "iso_date": "2026-06-19T20:00:00Z"
+      },
+      {
+        "price": 337,
+        "iso_date": "2026-06-20T20:00:00Z"
+      },
+      {
+        "price": 337,
+        "iso_date": "2026-06-21T20:00:00Z"
+      },
+      {
+        "price": 337,
+        "iso_date": "2026-06-22T20:00:00Z"
+      },
+      {
+        "price": 338,
+        "iso_date": "2026-06-23T20:00:00Z"
+      },
+      {
+        "price": 337,
+        "iso_date": "2026-06-24T20:00:00Z"
+      }
+    ]
+  },
+  "airports": [
+    {
+      "departure": [
+        {
+          "airport": {
+            "id": "BUS",
+            "name": "Alexander Kartveli Batumi International Airport (BUS)"
+          },
+          "city": "Batumi",
+          "country": "Georgia",
+          "country_code": "GE",
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQXKN8H1DZ64biDTJAjF_gTp1C0wSEWUsntR_SfOM8OvmTsM2GQeZb6bXZgwJl77YZ35pFzMqnJUpFweg",
+          "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT4wvasR6842WsJ5bKXXIUYdbp7NQbMC794N1uLV7jBvB6F1aasiv2Bka3F7rYn-QpctRvwCe7qrgZKVlJXCNqW2QiGIyK_XpNMEhzTie0"
+        }
+      ],
+      "arrival": [
+        {
+          "airport": {
+            "id": "TLV",
+            "name": "Ben Gurion Airport"
+          },
+          "city": "Tel Aviv-Yafo",
+          "country": "Israel",
+          "country_code": "IL",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4e63C86oyO0NLnyQWI9x_9hvFEvnelzdcWsD7SdOWtcg5s1LjiJ9stCgJqegVqoRkrxMuuEjmfl_heQ",
+          "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvWYb9eDBCdLxo8wHrosbHDGcMUhNaccLBR0I4wj8Fi4IJMB-cxVxStMZHMxcTUAL-yY2qP-6E6z704psILiO5Mw0_He3gtOR2kaW_Uys"
+        }
+      ]
+    }
+  ],
+  "cheaper_alternatives": [
+    {
+      "departure": "2026-09-23",
+      "price": 218
+    }
+  ],
+  "airlines": {
+    "alliances": [
+      {
+        "code": "ONEWORLD",
+        "name": "Oneworld"
+      },
+      {
+        "code": "SKYTEAM",
+        "name": "SkyTeam"
+      },
+      {
+        "code": "STAR_ALLIANCE",
+        "name": "Star Alliance"
+      }
+    ],
+    "airlines": [
+      {
+        "code": "BT",
+        "name": "Air Baltic"
+      },
+      {
+        "code": "IZ",
+        "name": "Arkia"
+      },
+      {
+        "code": "J2",
+        "name": "Azerbaijan Airlines"
+      },
+      {
+        "code": "LY",
+        "name": "El Al"
+      },
+      {
+        "code": "EK",
+        "name": "Emirates"
+      },
+      {
+        "code": "Q4",
+        "name": "Euroairlines"
+      },
+      {
+        "code": "FZ",
+        "name": "flydubai"
+      },
+      {
+        "code": "5F",
+        "name": "FLYONE"
+      },
+      {
+        "code": "3F",
+        "name": "FLYONE Armenia"
+      },
+      {
+        "code": "A9",
+        "name": "Georgian Airways"
+      },
+      {
+        "code": "6H",
+        "name": "Israir Airlines"
+      },
+      {
+        "code": "WZ",
+        "name": "Red Wings"
+      },
+      {
+        "code": "HY",
+        "name": "Uzbekistan"
+      }
+    ],
+    "hubs": [
+      {
+        "code": "GYD",
+        "name": "Baku"
+      }
+    ]
+  },
+  "baggage_allowance_links": [
+    {
+      "airline_code": "LY",
+      "airline": "El Al",
+      "url": "https://www.elal.com/en/PassengersInfo/Baggage/Pages/Policy.aspx"
+    }
+  ],
+  "passenger_assistance_links": [
+    {
+      "airline_code": "LY",
+      "airline": "El Al",
+      "url": "https://www.elal.com/eng/specialneeds"
+    }
+  ]
+}

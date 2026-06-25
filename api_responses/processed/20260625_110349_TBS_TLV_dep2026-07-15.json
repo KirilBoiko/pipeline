@@ -1,0 +1,40 @@
+[
+  {
+    "snapshot_date": "2026-06-25 11:03:49",
+    "departure_date": "2026-07-15",
+    "days_till_departure": 20,
+    "destination": "TLV",
+    "airline": "El Al",
+    "flight_number": "LY 5110",
+    "departure_time": "01:30",
+    "aircraft": "B737",
+    "price_usd": 193,
+    "duration_minutes": 160,
+    "is_direct": true,
+    "pi_lowest_price": 193,
+    "pi_price_level": "low",
+    "pi_typical_low": 210,
+    "pi_typical_high": 360,
+    "pi_price_trend_7d": -77.43,
+    "pi_price_vs_typical_low": -17
+  },
+  {
+    "snapshot_date": "2026-06-25 11:03:49",
+    "departure_date": "2026-07-15",
+    "days_till_departure": 20,
+    "destination": "TLV",
+    "airline": "Israir Airlines",
+    "flight_number": "6H 894",
+    "departure_time": "03:35",
+    "aircraft": "B737",
+    "price_usd": "N/A",
+    "duration_minutes": 160,
+    "is_direct": true,
+    "pi_lowest_price": 193,
+    "pi_price_level": "low",
+    "pi_typical_low": 210,
+    "pi_typical_high": 360,
+    "pi_price_trend_7d": -77.43,
+    "pi_price_vs_typical_low": -17
+  }
+]

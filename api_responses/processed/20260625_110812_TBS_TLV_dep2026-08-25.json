@@ -1,0 +1,40 @@
+[
+  {
+    "snapshot_date": "2026-06-25 11:08:12",
+    "departure_date": "2026-08-25",
+    "days_till_departure": 61,
+    "destination": "TLV",
+    "airline": "El Al",
+    "flight_number": "LY 5110",
+    "departure_time": "01:30",
+    "aircraft": "B737",
+    "price_usd": 295,
+    "duration_minutes": 160,
+    "is_direct": true,
+    "pi_lowest_price": 295,
+    "pi_price_level": "typical",
+    "pi_typical_low": 295,
+    "pi_typical_high": 510,
+    "pi_price_trend_7d": 2.0,
+    "pi_price_vs_typical_low": 0
+  },
+  {
+    "snapshot_date": "2026-06-25 11:08:12",
+    "departure_date": "2026-08-25",
+    "days_till_departure": 61,
+    "destination": "TLV",
+    "airline": "Georgian Airways",
+    "flight_number": "A9 695",
+    "departure_time": "08:05",
+    "aircraft": "B737",
+    "price_usd": 374,
+    "duration_minutes": 155,
+    "is_direct": true,
+    "pi_lowest_price": 295,
+    "pi_price_level": "typical",
+    "pi_typical_low": 295,
+    "pi_typical_high": 510,
+    "pi_price_trend_7d": 2.0,
+    "pi_price_vs_typical_low": 0
+  }
+]

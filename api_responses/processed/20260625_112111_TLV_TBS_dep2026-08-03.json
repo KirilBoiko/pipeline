@@ -1,0 +1,21 @@
+[
+  {
+    "snapshot_date": "2026-06-25 11:21:11",
+    "departure_date": "2026-08-03",
+    "days_till_departure": 39,
+    "destination": "TBS",
+    "airline": "Georgian Airways",
+    "flight_number": "A9 700",
+    "departure_time": "22:25",
+    "aircraft": "B737",
+    "price_usd": 542,
+    "duration_minutes": 150,
+    "is_direct": true,
+    "pi_lowest_price": 542,
+    "pi_price_level": "high",
+    "pi_typical_low": 175,
+    "pi_typical_high": 390,
+    "pi_price_trend_7d": 13.14,
+    "pi_price_vs_typical_low": 367
+  }
+]

@@ -1,0 +1,294 @@
+{
+  "search_metadata": {
+    "id": "search_QJGXn64VVWFJdaY2z45l1jp7",
+    "status": "Success",
+    "created_at": "2026-06-25T07:20:36Z",
+    "request_time_taken": 1.03,
+    "parsing_time_taken": 0.01,
+    "total_time_taken": 1.04,
+    "request_url": "https://www.google.com/travel/flights/search?tfs=CBwQAhogEgoyMDI2LTA3LTI3KABqBwgBEgNUTFZyBwgBEgNUQlNAAUgBcAGCAQsI____________AZgBAg&hl=en&gl=us&curr=USD",
+    "html_url": "https://www.searchapi.io/api/v1/searches/search_QJGXn64VVWFJdaY2z45l1jp7.html",
+    "json_url": "https://www.searchapi.io/api/v1/searches/search_QJGXn64VVWFJdaY2z45l1jp7"
+  },
+  "search_parameters": {
+    "engine": "google_flights",
+    "departure_id": "TLV",
+    "arrival_id": "TBS",
+    "currency": "USD",
+    "hl": "en",
+    "gl": "us",
+    "outbound_date": "2026-07-27",
+    "flight_type": "one_way",
+    "travel_class": "economy",
+    "stops": "nonstop",
+    "adults": "1",
+    "children": "0",
+    "infants_in_seat": "0",
+    "infants_on_lap": "0"
+  },
+  "other_flights": [
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Ben Gurion Airport",
+            "id": "TLV",
+            "date": "2026-07-27",
+            "time": "19:40"
+          },
+          "arrival_airport": {
+            "name": "Tbilisi International Airport",
+            "id": "TBS",
+            "date": "2026-07-27",
+            "time": "23:15"
+          },
+          "duration": 155,
+          "airplane": "Boeing 737",
+          "airline": "Israir Airlines",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/6H.png",
+          "travel_class": "Economy",
+          "flight_number": "6H 897",
+          "extensions": [
+            "Seat type Below Average Legroom",
+            "Legroom 29 inches",
+            "Carbon emission: 136 kg"
+          ],
+          "detected_extensions": {
+            "seat_type": "Below Average Legroom",
+            "legroom_short": "29 in",
+            "legroom_long": "29 inches",
+            "carbon_emission": 136
+          }
+        }
+      ],
+      "total_duration": 155,
+      "carbon_emissions": {
+        "this_flight": 137000,
+        "typical_for_this_route": 139000,
+        "difference_percent": -1,
+        "lowest_route": 137000
+      },
+      "type": "One way",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/6H.png",
+      "booking_token": "WyJDalJJTWtZdGFrOW1WWE5hUlZGQlFtWjZSMEZDUnkwdExTMHRMUzB0TFc5NWRXMHlNVUZCUVVGQlIyODRNWE5SU0RoVU5pMUJFZ1UyU0RnNU56Z2QiLFtbIlRMViIsIjIwMjYtMDctMjciLCJUQlMiLG51bGwsIjZIIiwiODk3Il1dXQ=="
+    }
+  ],
+  "airports": [
+    {
+      "departure": [
+        {
+          "airport": {
+            "id": "TLV",
+            "name": "Ben Gurion Airport"
+          },
+          "city": "Tel Aviv-Yafo",
+          "country": "Israel",
+          "country_code": "IL",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4e63C86oyO0NLnyQWI9x_9hvFEvnelzdcWsD7SdOWtcg5s1LjiJ9stCgJqegVqoRkrxMuuEjmfl_heQ",
+          "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvWYb9eDBCdLxo8wHrosbHDGcMUhNaccLBR0I4wj8Fi4IJMB-cxVxStMZHMxcTUAL-yY2qP-6E6z704psILiO5Mw0_He3gtOR2kaW_Uys"
+        }
+      ],
+      "arrival": [
+        {
+          "airport": {
+            "id": "TBS",
+            "name": "Tbilisi International Airport"
+          },
+          "city": "Tbilisi",
+          "country": "Georgia",
+          "country_code": "GE",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQiRaKF3HcwAd9JDME-lcEdo53DDlCyQwSFd0-F4OWnXJUj5ro3lY6LFRHXGK5wKhsAQGKZ-_XlSPEA5g",
+          "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRptCiSHNzsQbNV-XblFekSMmk0WFjG44W3zso2QeVqS1JsQYL0VteWBABDVwEiEMqpumBLOoU71855va1NZHHaDsNt2oLzvjIv_ACrNQU"
+        }
+      ]
+    }
+  ],
+  "airlines": {
+    "alliances": [
+      {
+        "code": "ONEWORLD",
+        "name": "Oneworld"
+      },
+      {
+        "code": "SKYTEAM",
+        "name": "SkyTeam"
+      },
+      {
+        "code": "STAR_ALLIANCE",
+        "name": "Star Alliance"
+      }
+    ],
+    "airlines": [
+      {
+        "code": "A3",
+        "name": "Aegean"
+      },
+      {
+        "code": "BT",
+        "name": "Air Baltic"
+      },
+      {
+        "code": "AF",
+        "name": "Air France"
+      },
+      {
+        "code": "JU",
+        "name": "Air Serbia"
+      },
+      {
+        "code": "IZ",
+        "name": "Arkia"
+      },
+      {
+        "code": "OS",
+        "name": "Austrian"
+      },
+      {
+        "code": "J2",
+        "name": "Azerbaijan Airlines"
+      },
+      {
+        "code": "BA",
+        "name": "British Airways"
+      },
+      {
+        "code": "C6",
+        "name": "CentrumAir"
+      },
+      {
+        "code": "DE",
+        "name": "Condor"
+      },
+      {
+        "code": "LY",
+        "name": "El Al"
+      },
+      {
+        "code": "EK",
+        "name": "Emirates"
+      },
+      {
+        "code": "EY",
+        "name": "Etihad"
+      },
+      {
+        "code": "FZ",
+        "name": "flydubai"
+      },
+      {
+        "code": "5F",
+        "name": "FLYONE"
+      },
+      {
+        "code": "3F",
+        "name": "FLYONE Armenia"
+      },
+      {
+        "code": "A9",
+        "name": "Georgian Airways"
+      },
+      {
+        "code": "6H",
+        "name": "Israir Airlines"
+      },
+      {
+        "code": "AZ",
+        "name": "ITA"
+      },
+      {
+        "code": "A4",
+        "name": "JSC Azimuth Airlines"
+      },
+      {
+        "code": "KL",
+        "name": "KLM"
+      },
+      {
+        "code": "LO",
+        "name": "LOT"
+      },
+      {
+        "code": "LH",
+        "name": "Lufthansa"
+      },
+      {
+        "code": "QR",
+        "name": "Qatar Airways"
+      },
+      {
+        "code": "WZ",
+        "name": "Red Wings"
+      },
+      {
+        "code": "GQ",
+        "name": "SKY express"
+      },
+      {
+        "code": "LX",
+        "name": "SWISS"
+      },
+      {
+        "code": "RO",
+        "name": "TAROM"
+      },
+      {
+        "code": "HY",
+        "name": "Uzbekistan"
+      }
+    ],
+    "hubs": [
+      {
+        "code": "ATH",
+        "name": "Athens"
+      },
+      {
+        "code": "GYD",
+        "name": "Baku"
+      },
+      {
+        "code": "OTP",
+        "name": "Bucharest"
+      },
+      {
+        "code": "DOH",
+        "name": "Doha"
+      },
+      {
+        "code": "DXB",
+        "name": "Dubai"
+      },
+      {
+        "code": "FRA",
+        "name": "Frankfurt am Main"
+      },
+      {
+        "code": "KRK",
+        "name": "Krak\u00f3w"
+      },
+      {
+        "code": "LCA",
+        "name": "Larnaca"
+      },
+      {
+        "code": "MUC",
+        "name": "Munich"
+      },
+      {
+        "code": "RHO",
+        "name": "Rhodes"
+      },
+      {
+        "code": "FCO",
+        "name": "Rome"
+      },
+      {
+        "code": "VIE",
+        "name": "Vienna"
+      },
+      {
+        "code": "WAW",
+        "name": "Warsaw"
+      }
+    ]
+  }
+}

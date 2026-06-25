@@ -1,0 +1,21 @@
+[
+  {
+    "snapshot_date": "2026-06-25 11:04:22",
+    "departure_date": "2026-07-18",
+    "days_till_departure": 23,
+    "destination": "TLV",
+    "airline": "Arkia",
+    "flight_number": "IZ 418",
+    "departure_time": "23:00",
+    "aircraft": "A319",
+    "price_usd": 375,
+    "duration_minutes": 155,
+    "is_direct": true,
+    "pi_lowest_price": null,
+    "pi_price_level": null,
+    "pi_typical_low": null,
+    "pi_typical_high": null,
+    "pi_price_trend_7d": null,
+    "pi_price_vs_typical_low": null
+  }
+]

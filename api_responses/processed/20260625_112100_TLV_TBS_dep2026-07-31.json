@@ -1,0 +1,21 @@
+[
+  {
+    "snapshot_date": "2026-06-25 11:21:00",
+    "departure_date": "2026-07-31",
+    "days_till_departure": 36,
+    "destination": "TBS",
+    "airline": "Arkia",
+    "flight_number": "IZ 417",
+    "departure_time": "18:10",
+    "aircraft": "A320",
+    "price_usd": 355,
+    "duration_minutes": 155,
+    "is_direct": true,
+    "pi_lowest_price": null,
+    "pi_price_level": null,
+    "pi_typical_low": null,
+    "pi_typical_high": null,
+    "pi_price_trend_7d": null,
+    "pi_price_vs_typical_low": null
+  }
+]
